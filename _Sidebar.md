@@ -15,12 +15,12 @@
 
 ## 相关技术简介
 
-* [开发平台与服务器](https://github.com/kun368/ACManager/wiki/paper-tech/开发平台与服务器)
-* [后端技术](https://github.com/kun368/ACManager/wiki/paper-tech/后端技术)
-* [前端技术](https://github.com/kun368/ACManager/wiki/paper-tech/前端技术)
-* [数据持久化技术](https://github.com/kun368/ACManager/wiki/paper-tech/数据持久化技术)
-* [算法与机器学习技术](https://github.com/kun368/ACManager/wiki/paper-tech/算法与机器学习技术)
-* [持续集成与容器云技术](https://github.com/kun368/ACManager/wiki/paper-tech/持续集成与容器云技术)
+* [开发平台与服务器](https://github.com/kun368/ACManager/wiki/开发平台与服务器)
+* [后端技术](https://github.com/kun368/ACManager/wiki/后端技术)
+* [前端技术](https://github.com/kun368/ACManager/wiki/前端技术)
+* [数据存储技术](https://github.com/kun368/ACManager/wiki/数据存储技术)
+* [算法与机器学习技术](https://github.com/kun368/ACManager/wiki/算法与机器学习技术)
+* [持续集成与容器云技术](https://github.com/kun368/ACManager/wiki/持续集成与容器云技术)
 
 ## 需求分析
 
