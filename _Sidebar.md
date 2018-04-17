@@ -13,7 +13,10 @@
 
 ## 绪论
 
-* [绪论](https://github.com/kun368/ACManager/wiki/论文-绪论)
+* [研究背景](https://github.com/kun368/ACManager/wiki/论文-绪论#研究背景)
+* [国内外相关研究](https://github.com/kun368/ACManager/wiki/论文-绪论#国内外相关研究)
+* [主要研究内容](https://github.com/kun368/ACManager/wiki/论文-绪论#主要研究内容)
+* [论文组织结构](https://github.com/kun368/ACManager/wiki/论文-绪论#论文组织结构)
 
 ## 相关技术简介
 
