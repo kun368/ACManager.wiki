@@ -13,6 +13,8 @@
 
 ## 绪论
 
+* [绪论](https://github.com/kun368/ACManager/wiki/论文-绪论)
+
 ## 相关技术简介
 
 * [开发平台与服务器](https://github.com/kun368/ACManager/wiki/开发平台与服务器)
